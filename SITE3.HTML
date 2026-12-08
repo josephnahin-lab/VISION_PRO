@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Épargne</title>
+    <link rel="stylesheet" href="SITE3.CSS">
+</head>
+
+<body>
+
+    <div class="background-circle circle1"></div>
+    <div class="background-circle circle2"></div>
+
+    <main class="container">
+
+        <header>
+            <div class="logo">💰</div>
+            <div>
+                <h1>Mon Épargne</h1>
+                <p>Gérez votre argent et atteignez vos objectifs.</p>
+            </div>
+        </header>
+
+        <!-- SALAIRE -->
+        <section class="card salary-card">
+            <div class="card-title">
+                <span>💼</span>
+                <h2>Mon salaire</h2>
+            </div>
+
+            <div class="amount" id="salaryDisplay">0 FCFA</div>
+
+            <button class="secondary-btn" onclick="editSalary()">
+                Modifier le salaire
+            </button>
+        </section>
+
+        <!-- OBJECTIF -->
+        <section class="card goal-card">
+
+            <div class="card-title">
+                <span>🎯</span>
+                <h2>Objectif d'épargne</h2>
+            </div>
+
+            <div class="goal-amount" id="goalDisplay">
+                0 FCFA
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <div class="progress-info">
+                <span id="savedDisplay">0 FCFA</span>
+                <span id="percentageDisplay">0%</span>
+            </div>
+
+            <button class="secondary-btn" onclick="editGoal()">
+                Modifier l'objectif
+            </button>
+
+        </section>
+
+        <!-- AJOUTER -->
+        <section class="card add-card">
+
+            <div class="card-title">
+                <span>➕</span>
+                <h2>Ajouter une épargne</h2>
+            </div>
+
+            <label for="savingInput">Montant à ajouter</label>
+
+            <div class="input-group">
+                <input
+                    type="number"
+                    id="savingInput"
+                    placeholder="Ex : 25 000"
+                    min="1"
+                >
+                <span>FCFA</span>
+            </div>
+
+            <button class="primary-btn" onclick="addSaving()">
+                Ajouter l'argent
+            </button>
+
+        </section>
+
+        <!-- HISTORIQUE -->
+        <section class="card history-card">
+
+            <div class="history-header">
+                <div class="card-title">
+                    <span>📜</span>
+                    <h2>Historique</h2>
+                </div>
+
+                <span id="historyCount">0 opération</span>
+            </div>
+
+            <div id="historyList" class="history-list">
+                <div class="empty-history">
+                    <span>📭</span>
+                    <p>Aucune épargne enregistrée.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- NOUVEAU CYCLE -->
+        <section class="reset-section">
+
+            <button class="reset-btn" onclick="resetSavings()">
+                ↻ Recommencer une nouvelle épargne
+            </button>
+
+            <p>
+                Cette action supprimera l'objectif, l'épargne et l'historique.
+            </p>
+
+        </section>
+
+        <footer>
+            <a href="https://regal-queijadas-55d3ab.netlify.app/" class="portfolio-link">Retour au portfolio</a>
+            <p>© 2026 — Mon Épargne</p>
+        </footer>
+
+    </main>
+
+    <script src="SITE3.JS"></script>
+
+</body>
+</html>

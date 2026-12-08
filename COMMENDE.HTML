@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Commande - NAHIN STYLE</title>
+
+    <link rel="stylesheet" href="SITE2.CSS">
+
+</head>
+
+
+<body class="order-page">
+
+
+    <!-- HEADER -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            NAHIN<span>STYLE</span>
+        </div>
+
+        <a href="SITE2.HTML" class="back-link">
+            ← Retour à la boutique
+        </a>
+
+    </header>
+
+
+    <!-- FORMULAIRE -->
+
+    <main class="order-container">
+
+
+        <div class="order-intro">
+
+            <p>
+                FINALISER LA COMMANDE
+            </p>
+
+            <h1>
+                Vos informations
+            </h1>
+
+            <span>
+                Renseignez vos coordonnées afin de préparer
+                votre commande.
+            </span>
+
+        </div>
+
+
+        <form id="orderForm" class="order-form">
+
+
+            <!-- ARTICLE -->
+
+            <div class="selected-product order-summary">
+                <div><small>RÉCAPITULATIF</small><div id="orderItems" class="order-items"></div></div>
+                <strong id="selectedPrice">0 FCFA</strong>
+            </div>
+            <!-- NOM -->
+
+            <div class="form-group">
+
+                <label for="name">
+                    Nom complet
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Ex : Joseph Nahin"
+                    required
+                >
+
+            </div>
+
+
+            <!-- TELEPHONE -->
+
+            <div class="form-group">
+
+                <label for="phone">
+                    Numéro de téléphone
+                </label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Ex : 07 00 00 00 00"
+                    required
+                >
+
+            </div>
+
+
+            <!-- LOCALISATION -->
+
+            <div class="form-group">
+
+                <label for="location">
+                    Localisation / lieu de livraison
+                </label>
+
+                <textarea
+                    id="location"
+                    rows="3"
+                    placeholder="Ex : Yopougon, Saint-André..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <!-- TOTAL -->
+
+            <div class="total-box">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="totalPrice">
+                    0 FCFA
+                </strong>
+
+            </div>
+
+
+            <!-- ENVOI -->
+
+            <button
+                type="submit"
+                class="whatsapp-button"
+            >
+                <span>💬</span>
+                Commander sur WhatsApp
+            </button>
+
+
+            <p class="security-text">
+                Vous serez redirigé vers WhatsApp avec
+                votre commande déjà préparée.
+            </p>
+
+
+        </form>
+
+    </main>
+
+
+    <script src="SITE2.JS"></script>
+
+</body>
+
+</html>

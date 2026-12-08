@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NAHIN STYLE - Boutique</title>
+
+    <link rel="stylesheet" href="SITE2.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="navbar">
+        <a class="logo" href="#accueil">NAHIN<span>STYLE</span></a>
+        <nav id="mainNav" aria-label="Navigation principale">
+            <a href="#accueil">Accueil</a><a href="#produits">Vêtements</a><a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="nav-icon" id="wishlistToggle" aria-label="Afficher les favoris">♡ <span id="wishlistCount">0</span></button>
+            <button class="cart-button" id="cartToggle" aria-label="Ouvrir le panier">Panier <span id="cartCount">0</span></button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="accueil">
+
+        <div class="hero-content">
+
+            <p class="small-title">
+                NOUVELLE COLLECTION
+            </p>
+
+            <h1>
+                Ton style.<br>
+                Ton identité.
+            </h1>
+
+            <p>
+                Découvrez notre sélection de vêtements
+                modernes et tendance.
+            </p>
+
+            <a href="#produits" class="hero-button">
+                Découvrir la collection
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= VÊTEMENTS QUI DÉFILENT ================= -->
+
+    <section class="featured">
+
+        <div class="section-title">
+
+            <p>COLLECTION</p>
+
+            <h2>
+                Découvrez nos nouveautés
+            </h2>
+
+        </div>
+
+
+        <div class="slider">
+
+            <div class="slider-track">
+
+                <div class="slide">
+                    <img src="vetement-tshirt.jpg">
+                </div>
+
+                <div class="slide">
+                    <img src="vetement-chemise.jpg">
+                </div>
+
+                <div class="slide">
+                    <img src="vetement-mode.jpg">
+                </div>
+
+                <div class="slide">
+                    <img src="vetement-veste.jpg">
+                </div>
+
+                <!-- duplication pour animation continue -->
+
+                <div class="slide">
+                    <img src="vetement-tshirt.jpg">
+                </div>
+
+                <div class="slide">
+                    <img src="vetement-chemise.jpg">
+                </div>
+
+                <div class="slide">
+                    <img src="vetement-mode.jpg">
+                </div>
+
+                <div class="slide">
+                    <img src="vetement-veste.jpg">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PRODUITS ================= -->
+
+    <section class="products-section" id="produits">
+        <div class="section-title shop-heading">
+            <p>LA COLLECTION NAHIN STYLE</p>
+            <h2>Des pièces pour affirmer ton style</h2>
+            <span>Explore les nouveautés, choisis ta taille et compose ton panier.</span>
+        </div>
+        <div class="shop-toolbar">
+            <label class="search-box"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="productSearch" type="search" placeholder="Rechercher un vêtement…" aria-label="Rechercher un vêtement"></label>
+            <div class="category-filters" role="group" aria-label="Filtrer par catégorie">
+                <button class="filter-chip active" data-category="Tout">Tout</button>
+                <button class="filter-chip" data-category="T-shirts">T-shirts</button>
+                <button class="filter-chip" data-category="Chemises">Chemises</button>
+                <button class="filter-chip" data-category="Vestes">Vestes</button>
+                <button class="filter-chip" data-category="Ensembles">Ensembles</button>
+            </div>
+            <div class="toolbar-bottom">
+                <span id="productCount" class="product-count">16 articles</span>
+                <label class="sort-label">Trier par
+                    <select id="productSort" aria-label="Trier les vêtements">
+                        <option value="featured">Sélection</option><option value="price-asc">Prix croissant</option><option value="price-desc">Prix décroissant</option><option value="name">Nom</option>
+                    </select>
+                </label>
+                <button class="favorites-filter" id="favoritesFilter"><i class="fa-regular fa-heart"></i> Mes favoris</button>
+            </div>
+        </div>
+        <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+        <p class="empty-products" id="emptyProducts" hidden>Aucun vêtement ne correspond à ta recherche.</p>
+    </section>
+    <!-- ================= AVANTAGES ================= -->
+
+    <section class="advantages">
+
+        <div>
+            <span>🚚</span>
+            <h3>Livraison</h3>
+            <p>Livraison selon votre localisation.</p>
+        </div>
+
+        <div>
+            <span>💬</span>
+            <h3>Commande WhatsApp</h3>
+            <p>Commandez directement avec le vendeur.</p>
+        </div>
+
+        <div>
+            <span>✨</span>
+            <h3>Qualité</h3>
+            <p>Des articles sélectionnés avec soin.</p>
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="contact">
+
+        <div class="logo">
+            NAHIN<span>STYLE</span>
+        </div>
+
+        <p>
+            Votre style, votre identité.
+        </p>
+
+        <a href="index.HTML" class="portfolio-link">Retour au portfolio</a>
+
+        <p class="copyright">
+            © 2026 NAHIN STYLE — Tous droits réservés.
+        </p>
+
+    </footer>
+
+
+    <div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="cart-drawer" id="cartDrawer" aria-hidden="true"><div class="drawer-head"><div><small>TA SÉLECTION</small><h2>Ton panier</h2></div><button class="drawer-close" id="drawerClose" aria-label="Fermer le panier">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-summary"><div><span>Sous-total</span><strong id="cartTotal">0 FCFA</strong></div><p>La livraison sera confirmée avec le vendeur.</p><button class="checkout-button" id="checkoutCart">Continuer ma commande</button></div></aside><div class="shop-toast" id="shopToast" role="status" aria-live="polite"></div>
+    <script src="SITE2.JS"></script>
+
+</body>
+</html>
+
+
+
+
+

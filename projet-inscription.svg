@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Apercu du site EventConnect</title>
+  <desc id="desc">Interface d'inscription a un evenement avec formulaire.</desc>
+  <rect width="1200" height="700" fill="#f4f7fb"/><rect width="1200" height="230" fill="#173b7a"/>
+  <text x="70" y="68" fill="#60a5fa" font-family="Arial, sans-serif" font-size="30" font-weight="700">EventConnect</text><text x="70" y="145" fill="white" font-family="Arial, sans-serif" font-size="42" font-weight="700">Inscris-toi en quelques minutes.</text><text x="70" y="185" fill="#dbeafe" font-family="Arial, sans-serif" font-size="18">Participe a notre prochain evenement.</text>
+  <rect x="700" y="275" width="390" height="345" rx="14" fill="white" stroke="#dbe3ef" stroke-width="3"/><text x="745" y="325" fill="#172033" font-family="Arial, sans-serif" font-size="25" font-weight="700">Formulaire d'inscription</text>
+  <text x="745" y="370" fill="#334155" font-family="Arial, sans-serif" font-size="15">Nom complet</text><rect x="745" y="382" width="300" height="38" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="745" y="455" fill="#334155" font-family="Arial, sans-serif" font-size="15">Adresse email</text><rect x="745" y="467" width="300" height="38" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><rect x="745" y="545" width="170" height="42" rx="7" fill="#f97316"/><text x="775" y="572" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="700">S'inscrire</text>
+  <circle cx="250" cy="430" r="105" fill="#dbeafe"/><path d="M190 480c12-75 108-75 120 0" fill="#2563eb"/><circle cx="250" cy="390" r="42" fill="#f8c9a0"/>
+</svg>

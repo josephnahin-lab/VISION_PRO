@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Joseph Nahin, développeur informatique junior et administrateur système.">
+  <meta name="theme-color" content="#10100f">
+  <title>Joseph Nahin — Développeur informatique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__word">JN</div>
+    <div class="preloader__line"><span></span></div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="header" data-header>
+    <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+      <span>JN</span><sup>©26</sup>
+    </a>
+    <nav class="desktop-nav" aria-label="Navigation principale">
+      <a href="#apropos"><span>01</span>Profil</a>
+      <a href="#impact"><span>02</span>Impact</a>
+      <a href="#projets"><span>03</span>Projets</a>
+      <a href="#parcours"><span>04</span>Parcours</a>
+      <a href="#competences"><span>05</span>Compétences</a>
+      <a href="#contact"><span>06</span>Contact</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-mobile">
+      <span>Menu</span>
+      <i></i><i></i>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="menu-mobile" aria-hidden="true">
+    <nav aria-label="Navigation mobile">
+      <a href="#accueil"><b>00</b><span>Accueil</span></a>
+      <a href="#apropos"><b>01</b><span>Profil</span></a>
+      <a href="#impact"><b>02</b><span>Impact</span></a>
+      <a href="#projets"><b>03</b><span>Projets</span></a>
+      <a href="#parcours"><b>04</b><span>Parcours</span></a>
+      <a href="#competences"><b>05</b><span>Compétences</span></a>
+      <a href="#contact"><b>06</b><span>Contact</span></a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="hero" id="accueil" data-section>
+      <div class="hero__grid">
+        <div class="hero__title">
+          <p class="eyebrow hero__eyebrow">Développeur informatique <span>· Côte d'Ivoire</span></p>
+          <h1>
+            <span class="title-line"><span>Joseph</span></span>
+            <span class="title-line title-line--offset"><span>Nahin</span></span>
+          </h1>
+        </div>
+        <figure class="hero__portrait image-reveal">
+          <div class="image-reveal__mask">
+            <img src="WhatsApp Image 2026-08-31 at 21.42.30.jpeg" alt="Portrait de Joseph Nahin" fetchpriority="high">
+          </div>
+          <figcaption>
+            <span>Disponible pour</span>
+            <strong>opportunités & collaborations</strong>
+          </figcaption>
+        </figure>
+        <div class="hero__intro">
+          <p>Je conçois des interfaces utiles, des solutions numériques et des outils techniques avec précision, curiosité et méthode.</p>
+          <a class="circle-link" href="#apropos" aria-label="Découvrir le portfolio">
+            <span>Découvrir</span><b>↓</b>
+          </a>
+        </div>
+      </div>
+      <div class="hero__bottom">
+        <span>Portfolio / 2026</span>
+        <span>Scroll <i>↓</i></span>
+      </div>
+    </section>
+
+    <section class="section about" id="apropos" data-section>
+      <div class="section-heading">
+        <p><span>01</span> Profil</p>
+        <p>À propos</p>
+      </div>
+      <div class="about__statement reveal">
+        <h2>Construire des expériences simples, utiles et durables.</h2>
+      </div>
+      <div class="about__body">
+        <figure class="about__photo image-reveal">
+          <div class="image-reveal__mask">
+            <img src="WhatsApp Image 2026-11-28 at 02.52.29.jpeg" alt="Joseph Nahin travaillant sur ses projets" loading="lazy">
+          </div>
+        </figure>
+        <div class="about__text reveal">
+          <p class="lead">Développeur informatique junior passionné par la création de solutions numériques et l'apprentissage continu des technologies.</p>
+          <p>Mon parcours m'a permis d'acquérir des bases solides en développement web, programmation, bases de données, réseaux informatiques et systèmes. Curieux et motivé, j'aime transformer une idée en projet concret.</p>
+          <div class="expertises">
+            <article><span>01</span><h3>Développement web</h3><p>Interfaces modernes et responsives</p></article>
+            <article><span>02</span><h3>Systèmes & réseaux</h3><p>Fondamentaux techniques et administration</p></article>
+            <article><span>03</span><h3>Solutions numériques</h3><p>Outils clairs orientés utilisateur</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section impact" id="impact" data-section>
+      <div class="section-heading">
+        <p><span>02</span> Impact</p>
+        <p>Chiffres clés</p>
+      </div>
+      <div class="stats">
+        <article class="stat reveal"><strong data-count="8">0</strong><sup>+</sup><p>Projets réalisés</p></article>
+        <article class="stat reveal"><strong data-count="7">0</strong><sup>+</sup><p>Technologies explorées</p></article>
+        <article class="stat reveal"><strong data-count="3">0</strong><sup></sup><p>Domaines principaux</p></article>
+        <article class="stat reveal"><strong data-count="2026">0</strong><sup></sup><p>Année en cours</p></article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projets" data-section>
+      <div class="section-heading">
+        <p><span>03</span> Projets</p>
+        <p>Études de cas</p>
+      </div>
+      <a href="https://github.com/josephnahin-lab" class="projects__github" target="_blank" rel="noreferrer">Explorer mon profil GitHub <span>↗</span></a>
+
+      <article class="project project--dark reveal">
+        <div class="project__visual image-reveal">
+          <div class="image-reveal__mask">
+            <img src="projet-boutique.svg" alt="Aperçu du projet Nahin Style" loading="lazy">
+          </div>
+        </div>
+        <div class="project__copy">
+          <p class="project__meta">01 / Application web / 2026</p>
+          <h2>Nahin Style</h2>
+          <p class="project__summary">Une boutique de vêtements avec recherche, filtres, favoris, panier et commande WhatsApp.</p>
+          <dl><div><dt>Objectif</dt><dd>Rendre l'achat de vêtements simple depuis mobile.</dd></div><div><dt>Mission</dt><dd>Conception, interface, interactions et parcours utilisateur.</dd></div></dl>
+          <a href="SITE2.HTML" class="text-link">Voir le projet <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project project--reverse reveal">
+        <div class="project__visual image-reveal">
+          <div class="image-reveal__mask">
+            <img src="projet-epargne.svg" alt="Aperçu du projet Naya" loading="lazy">
+          </div>
+        </div>
+        <div class="project__copy">
+          <p class="project__meta">02 / Système financier / 2026</p>
+          <h2>Naya</h2>
+          <p class="project__summary">Un espace personnel pour définir des objectifs, suivre l'épargne et préparer ses projets.</p>
+          <dl><div><dt>Objectif</dt><dd>Clarifier les objectifs financiers et les progrès.</dd></div><div><dt>Mission</dt><dd>Tableau de bord, suivi et visualisation des objectifs.</dd></div></dl>
+          <a href="https://josephnahin-lab.github.io/EPARGNE/" class="text-link" target="_blank" rel="noreferrer">Visiter Naya <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project project--warm reveal">
+        <div class="project__visual image-reveal">
+          <div class="image-reveal__mask">
+            <img src="projet-inscription.svg" alt="Aperçu du projet d'inscription" loading="lazy">
+          </div>
+        </div>
+        <div class="project__copy">
+          <p class="project__meta">03 / Application / 2026</p>
+          <h2>Site basique d'enregistrement</h2>
+          <p class="project__summary">EventConnect — une interface d'enregistrement permettant de renseigner les informations d'une personne.</p>
+          <dl><div><dt>Objectif</dt><dd>Créer un parcours d'inscription accessible et simple.</dd></div><div><dt>Mission</dt><dd>Structure, formulaire et validation des données.</dd></div></dl>
+          <a href="site1.html" class="text-link">Voir le projet <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project project--blue reveal">
+        <div class="project__visual image-reveal">
+          <div class="image-reveal__mask project-art project-art--learning">
+            <span aria-hidden="true">L</span>
+          </div>
+        </div>
+        <div class="project__copy">
+          <p class="project__meta">04 / Apprentissage numérique / 2026</p>
+          <h2>Librescence</h2>
+          <p class="project__summary">Une plateforme pour explorer des domaines, suivre sa progression, réviser des quiz et construire son portfolio.</p>
+          <dl><div><dt>Objectif</dt><dd>Accompagner l'apprentissage avec des contenus et une progression structurés.</dd></div><div><dt>Mission</dt><dd>Conception des parcours, interface, quiz et suivi de progression.</dd></div></dl>
+          <a href="https://josephnahin-lab.github.io/PROJET1/" class="text-link" target="_blank" rel="noreferrer">Visiter Librescence <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project project--green reveal">
+        <div class="project__visual image-reveal">
+          <div class="image-reveal__mask project-art project-art--food">
+            <span aria-hidden="true">Z</span>
+          </div>
+        </div>
+        <div class="project__copy">
+          <p class="project__meta">05 / Anti-gaspillage alimentaire / 2026</p>
+          <h2>ZéroGaspil CI</h2>
+          <p class="project__summary">Une plateforme locale qui met en avant les offres alimentaires des commerces pour sauver des repas et limiter le gaspillage.</p>
+          <dl><div><dt>Objectif</dt><dd>Mettre en relation les commerces et les personnes proches de leurs offres.</dd></div><div><dt>Mission</dt><dd>Interface locale, présentation des offres et parcours de découverte.</dd></div></dl>
+          <a href="https://josephnahin-lab.github.io/ZEROGASP/" class="text-link" target="_blank" rel="noreferrer">Visiter ZéroGaspil <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project project--rose reveal">
+        <div class="project__visual image-reveal">
+          <div class="image-reveal__mask project-art project-art--salon">
+            <span aria-hidden="true">M</span>
+          </div>
+        </div>
+        <div class="project__copy">
+          <p class="project__meta">06 / Réservation de services / 2026</p>
+          <h2>Maison Lune</h2>
+          <p class="project__summary">Un espace de gestion de salon pour recevoir les demandes de rendez-vous, les confirmer ou les annuler et répondre aux clientes.</p>
+          <dl><div><dt>Objectif</dt><dd>Centraliser les rendez-vous et faciliter le suivi des demandes.</dd></div><div><dt>Mission</dt><dd>Agenda, réservation, confirmation, annulation et gestion des clientes.</dd></div></dl>
+          <a href="https://josephnahin-lab.github.io/VISITE/" class="text-link" target="_blank" rel="noreferrer">Visiter Maison Lune <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project project--olive reveal">
+        <div class="project__visual image-reveal">
+          <div class="image-reveal__mask project-art project-art--stock">
+            <span aria-hidden="true">A</span>
+          </div>
+        </div>
+        <div class="project__copy">
+          <p class="project__meta">07 / Gestion d'inventaire / 2026</p>
+          <h2>Atelier — Gestion de stock</h2>
+          <p class="project__summary">Un tableau de bord pour gérer un catalogue, enregistrer les entrées et sorties et repérer les produits à réapprovisionner.</p>
+          <dl><div><dt>Objectif</dt><dd>Donner une vue claire du stock disponible et des mouvements.</dd></div><div><dt>Mission</dt><dd>Catalogue, alertes, historique des mouvements et suivi.</dd></div></dl>
+          <a href="https://josephnahin-lab.github.io/STOCK/" class="text-link" target="_blank" rel="noreferrer">Visiter Atelier <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project project--teal reveal">
+        <div class="project__visual image-reveal">
+          <div class="image-reveal__mask project-art project-art--register">
+            <span aria-hidden="true">A</span>
+          </div>
+        </div>
+        <div class="project__copy">
+          <p class="project__meta">08 / Accueil d'entreprise / 2026</p>
+          <h2>Accueil — Registre visiteurs</h2>
+          <p class="project__summary">Un registre numérique pour saisir les arrivées, retrouver l'historique et joindre rapidement les visiteurs.</p>
+          <dl><div><dt>Objectif</dt><dd>Remplacer les registres papier par un suivi rapide et consultable.</dd></div><div><dt>Mission</dt><dd>Enregistrement des visiteurs, historique et contact.</dd></div></dl>
+          <a href="https://josephnahin-lab.github.io/ACCUEIL/" class="text-link" target="_blank" rel="noreferrer">Visiter Accueil <span>↗</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="gallery" id="galerie" data-section aria-labelledby="gallery-title">
+      <h2 class="gallery__title" id="gallery-title">Langages de programmation</h2>
+      <ul class="gallery__languages" aria-label="Langages de programmation" tabindex="0">
+        <li class="gallery__language">HTML5</li>
+        <li class="gallery__language">CSS3</li>
+        <li class="gallery__language">JavaScript</li>
+        <li class="gallery__language">C</li>
+        <li class="gallery__language">SQL</li>
+      </ul>
+    </section>
+
+    <section class="section timeline-section" id="parcours" data-section>
+      <div class="section-heading">
+        <p><span>04</span> Parcours</p>
+        <p>Formation & expérience</p>
+      </div>
+      <div class="timeline" data-timeline>
+        <div class="timeline__line" aria-hidden="true"><span></span></div>
+        <article class="timeline__item reveal">
+          <time>2026</time><div><h3>BTS Informatique &amp; Développeur d'Applications</h3><p>PIGIER Côte d'Ivoire</p><small>Admissible</small></div>
+        </article>
+        <article class="timeline__item reveal">
+          <time>2024 — 2026</time><div><h3>Licence 1 &amp; 2 — Informatique</h3><p>PIGIER Côte d'Ivoire · Système LMD</p></div>
+        </article>
+        <article class="timeline__item reveal">
+          <time>2024</time><div><h3>Baccalauréat — Série D</h3><p>Groupe scolaire Newton de Yopougon</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section universe" id="univers" data-section>
+      <div class="section-heading">
+        <p><span>05</span> Univers</p>
+        <p>Personnalité</p>
+      </div>
+      <div class="universe__grid">
+        <div class="universe__title reveal"><h2>Curieux par nature.<br>Précis dans le geste.</h2></div>
+        <div class="universe__list reveal">
+          <p><span>01</span>Apprentissage continu</p>
+          <p><span>02</span>Technologie utile</p>
+          <p><span>03</span>Design & structure</p>
+          <p><span>04</span>Projets concrets</p>
+        </div>
+        <figure class="universe__image image-reveal"><div class="image-reveal__mask"><img src="WhatsApp Image 2026-09-04 at 15.10.42.jpeg" alt="Vue personnelle — espace créatif" loading="lazy"></div></figure>
+      </div>
+    </section>
+
+    <section class="section skills" id="competences" data-section>
+      <div class="section-heading">
+        <p><span>06</span> Compétences</p>
+        <p>Outils & savoir-faire</p>
+      </div>
+      <div class="skills__grid">
+        <article class="reveal"><h3>Développement</h3><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git & GitHub</li></ul></article>
+        <article class="reveal"><h3>Programmation</h3><ul><li>C</li><li>ALGO</li><li>Conception d'algorithmes</li></ul></article>
+        <article class="reveal"><h3>Données & systèmes</h3><ul><li>SQL</li><li>MariaDB / MySQL</li><li>Windows</li><li>Linux — bases</li></ul></article>
+        <article class="reveal"><h3>Réseaux & logiciel</h3><ul><li>TCP/IP</li><li>Packet Tracer</li><li>Architecture PC</li><li>CapCut</li></ul></article>
+        <article class="reveal"><h3>Compétences personnelles</h3><ul><li>Organisation</li><li>Curiosité</li><li>Priorisation</li><li>Autonomie</li></ul></article>
+        <article class="reveal"><h3>Marketing digital</h3><ul><li>SEO</li><li>Réseaux sociaux</li><li>Campagnes</li></ul></article>
+        <article class="reveal"><h3>Montage vidéo</h3><ul><li>CapCut</li><li>Contenus visuels dynamiques</li></ul></article>
+        <article class="reveal"><h3>Gestion de projet</h3><ul><li>Planification</li><li>Priorisation</li><li>Suivi</li></ul></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" data-section>
+      <div class="contact__top">
+        <p>07 / Contact</p>
+        <p>Discutons de votre projet</p>
+      </div>
+      <div class="contact__main reveal">
+        <div class="contact__copy">
+          <p>Une idée, une opportunité ou une collaboration ?</p>
+          <a class="contact__email" href="mailto:josephnahin@icloud.com">josephnahin@<br>icloud.com</a>
+        </div>
+        <form class="contact-form">
+          <div class="input-group"><label for="name">Nom</label><input type="text" id="name" name="name" placeholder="Votre nom" required></div>
+          <div class="input-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="Votre adresse email" required></div>
+          <div class="input-group"><label for="subject">Sujet</label><input type="text" id="subject" name="subject" placeholder="Sujet du message"></div>
+          <div class="input-group"><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Votre message" required></textarea></div>
+          <div class="contact-actions">
+            <button type="submit" class="btn" data-target="email">Envoyer par email</button>
+            <button type="submit" class="btn whatsapp" data-target="whatsapp">Envoyer sur WhatsApp</button>
+          </div>
+        </form>
+      </div>
+      <footer class="contact__footer">
+        <div><span>Téléphone</span><a href="https://wa.me/2250585946090" target="_blank" rel="noreferrer">+225 05 85 94 60 90</a></div>
+        <div><span>Réseaux</span><a href="https://github.com/josephnahin-lab" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+        <div><span>Localisation</span><p>Côte d'Ivoire</p></div>
+        <a class="back-to-top" href="#accueil">Retour en haut ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="script.JS"></script>
+</body>
+</html>
